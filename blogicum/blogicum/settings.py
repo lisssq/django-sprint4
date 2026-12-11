@@ -3,7 +3,6 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 TEMPLATES_DIR = BASE_DIR / 'templates'
 
-# Ключ только для локального учебного проекта.
 SECRET_KEY = 'django-insecure-blogicum-local-study-project-only'
 DEBUG = True
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
